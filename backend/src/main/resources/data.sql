@@ -1,0 +1,2 @@
+-- Sample menu items (will be loaded by DataInitializer.java instead)
+-- This file is kept for reference or manual database initialization if needed
