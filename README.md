@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Voice Food Order App
 
 A full-stack voice-enabled food ordering application using Agora Web SDK, React, Spring Boot, and PostgreSQL.
@@ -75,3 +76,6 @@ Frontend will start on `http://localhost:3000`
 - Order preview and editing
 - Order history tracking
 - Fallback to manual input if mic permission denied
+=======
+# Voice_food_delivery_app
+>>>>>>> 61bd4130dc305edfd03b48777e88a1313d5ff0c6
